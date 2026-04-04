@@ -1,0 +1,34 @@
+{
+  "name": "@otbokhaly/shared",
+  "version": "1.0.0",
+  "description": "Shared models, types, and logic for Otbokhaly apps",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bits-Solutions-co/otbokhly-shared.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Bits-Solutions-co/otbokhly-shared/issues"
+  },
+  "homepage": "https://github.com/Bits-Solutions-co/otbokhly-shared#readme",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
