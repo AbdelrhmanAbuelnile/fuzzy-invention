@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Bits-Solutions-co/otbokhly-shared.git"
+    "url": "git+https://github.com/Bits-Solutions-co/otbokhly-shared"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
